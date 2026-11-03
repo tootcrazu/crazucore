@@ -185,6 +185,7 @@ footer{
 
     transform: translate(-50%, -50%);
     position: absolute;
+    z-index:10;
     
     animation-duration:1s;
     animation-iteration-count: 1;
@@ -397,6 +398,13 @@ footer{
     opacity:100%;
     left:160%;
     top:140%;
+}
+
+#home-orbcenter{
+    top:0px;
+    left:0px;
+
+    z-index:1;
 }
 
 #homem-body{
