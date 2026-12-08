@@ -8,12 +8,110 @@
 </head>
 
 
+<body>
 
+    <img id="machineimg" src="machine.gif">
+    <img id="conveyerimg" src="conveyer.png">
+
+
+    <div id="buttons">
+
+        <div id="rulesbutton" style="background-color:yellow">Rules</div>
+        <div id="pullgamebutton" style="background-color:magenta">Pick a Game</div>
+        <div id="listbutton" style="background-color:aqua">Game List</div>
+
+    </div>
+
+    <div id="popup" class="_hide" onclick="document.getElementById('popup').classList = '_hide'">
+
+        This is a challenge I was inspired to do thanks to <a href="https://www.youtube.com/watch?v=k5WmGsi9fQs" style="color:yellow">This video</a> by Dan Jones. The rules are as follows: <br>
+
+        The machine picks a game for me from the list, and I beat a run to it's stipulations. if I beat 5 runs in a row, I have won! <br>
+
+        No rerolls, unless the game has already been played in that streak. You're welcome to suggest a game, if you'd like.
+
+    </div>
+
+    </div>
+
+</body>
 
 
 </html>
 
 <style>
+    ._hide{
+        display: none;
+    }
+
+    body{
+        background-color: black;
+    }
+
+    #machineimg{
+        position: absolute;
+        top:calc(50% - 60px);
+        left:calc(50% - 60px);
+
+        transform: translate(-50%, -50%);
+
+        z-index: 10;
+    }
+
+    #conveyerimg{
+        position: absolute;
+        top:calc(50% - 60px);
+        left:calc(50% + 90px);
+
+        transform: translate(-50%, -50%);
+
+        z-index: 9;
+    }
+
+    #popup{
+        position: absolute;
+        z-index: 99;
+
+        top:calc(50% - 80px);
+        left:50%;
+        transform: translate(-50%, -50%);
+
+        width:400px;
+        height:400px;
+        background-color: black;
+        filter:drop-shadow(2px 2px 10px white) drop-shadow(-2px -2px 10px white);
+
+        color:white;
+        font-size: 18px;
+
+    }
+
+    #buttons{
+        position: absolute;
+
+        top:calc(50% + 80px);
+        left:50%;
+        transform: translate(-50%, -50%);
+
+        width:390px;
+        height:40px;
+
+        display: flex;
+        flex-direction: row;
+
+        justify-content: space-between;
+    }
+
+    #buttons div{
+        width:120px;
+        height:100%;
+
+        display: flex;
+
+        justify-content: center;
+        align-items: center;
+    }
+
 
 </style>
 
@@ -45,4 +143,5 @@ gameList.set("Into The Breach", new Game("Similar to FTL, I'be playing on Easy d
 gameList.set("Balatro", new Game("Gold Stake, random deck.", "hrd"))
 gameList.set("Dicey Dungeons", new Game("I'll roll a couple of dice (hah) to pick a character and episode.", "med"))
 gameList.set("My Choice", new Game("I get to pick one!", "esy"))
+
 </script>
