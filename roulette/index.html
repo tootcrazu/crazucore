@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spin! That! Machine!</title>
+    <meta name="description" content="crazucore">
+</head>
+
+
+
+
+
+</html>
+
+<style>
+
+</style>
+
+<script>
+
+class Game{
+    constructor(blurb, diff, weight = 10){
+        this.blurb = blurb;
+        this.diff = diff;
+        this.weight = weight;
+    }
+}
+
+let gameList = new Map()
+
+gameList.set('Slay The Spire 2', new Game("Slay The Spire II runs will be played at ascension 9, with a random character.", "med", 15))
+gameList.set('Slay The Spire: Downfall', new Game("Downfall runs will be played at the highest ascention I have unlocked, with a random character.", "esy"))
+gameList.set('Risk of Rain 2', new Game("Risk of Rain 2 games will be played on 'Rainstorm' difficulty.", "med"))
+gameList.set('Pronoun Palace', new Game("Pronoun Palace runs will be played with whichever character I have the lowest clearance level on, with the higest available clearance.", "esy"))
+gameList.set('Slay The Spire II: Dread Mode', new Game("I gave it 10 times less weight than most other options, but I can roll a Dread Mode run. I get to pick the character.", "hrd", 1))
+gameList.set('The Binding of Isaac: Repentance (Random Character)', new Game("I roll a random non-tainted character from Isaac and do a Hard run.", "esy", 7))
+gameList.set('The Binding of Isaac: Repentance (Random Tainted Character)', new Game("I roll a random tainted character from Isaac and do a Hard run. Slightly rarer.", "med", 3))
+gameList.set("Inscryption", new Game("A run of Kaycee's Mod. Ho Hook, Smaller Backpack, Cloverless and Pricey Pelts will be enabled.", "med"))
+gameList.set("Dome Keeper", new Game("A run of Dome Keeper at XXXX difficulty.", "esy"))
+gameList.set("Monster Train 2", new Game("A run of Monster Train 2 at Covenant Rank 9. Random clans + random pyre heart.", "med"))
+gameList.set("Cobalt Core", new Game("A run of Cobalt Core with random characters, and at Harder difficulty.", "esy"))
+gameList.set("FTL: Faster Than Light", new Game("A run of FTL at Easy difficulty. Might bump it up to Normal at some point, but FTL is really hard.", "med"))
+gameList.set("Into The Breach", new Game("Similar to FTL, I'be playing on Easy difficulty but might bump it up if it's too easy.", "med"))
+gameList.set("Balatro", new Game("Gold Stake, random deck.", "hrd"))
+gameList.set("Dicey Dungeons", new Game("I'll roll a couple of dice (hah) to pick a character and episode.", "med"))
+gameList.set("My Choice", new Game("I get to pick one!", "esy"))
+</script>
